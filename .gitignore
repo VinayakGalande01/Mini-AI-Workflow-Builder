@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.env
+DS_Store (for macOS users)
+dist/ or build/ (if any build process is added later)
